@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+@keyframes pop { from { opacity: 0; transform: translateY(12px) scale(.96); } to { opacity: 1; transform: none; } }
+
+@theme static {
+  /* Brand green (primary) */
+  --color-pg-green-50:  #f1f8f3;
+  --color-pg-green-100: #dcefe1;
+  --color-pg-green-200: #b9dfc4;
+  --color-pg-green-400: #4fa36b;
+  --color-pg-green-600: #237a45;
+  --color-pg-green-700: #1c6439;
+  --color-pg-green-800: #164f2e;
+  --color-pg-green-900: #0f3a21;
+
+  /* Brand red (accent / call to action) */
+  --color-pg-red-50:  #fef2f2;
+  --color-pg-red-100: #fde3e3;
+  --color-pg-red-400: #ec5a5f;
+  --color-pg-red-500: #e03238;
+  --color-pg-red-600: #c8202a;
+  --color-pg-red-700: #a51a23;
+
+  /* Soft neutrals: no pure white / pure black, easier on the eyes */
+  --color-pg-bg:      #f8faf6;
+  --color-pg-surface: #ffffff;
+  --color-pg-ink:     #16231b;
+  --color-pg-muted:   #5b6b61;
+  --color-pg-line:    #e3eae4;
+
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", "Noto Sans Bengali", sans-serif;
+
+  --shadow-pg-card: 0 1px 2px rgb(22 35 27 / .05), 0 8px 24px -12px rgb(22 35 27 / .18);
+  --shadow-pg-lift: 0 2px 4px rgb(22 35 27 / .06), 0 18px 40px -16px rgb(22 35 27 / .28);
+}
+
+:root {
+  --pg-grad-green: linear-gradient(135deg, #164f2e 0%, #237a45 55%, #3b9a5e 100%);
+  --pg-grad-red:   linear-gradient(135deg, #a51a23 0%, #c8202a 50%, #e03238 100%);
+  --pg-grad-brand: linear-gradient(120deg, #164f2e 0%, #237a45 48%, #c8202a 130%);
+  --pg-grad-soft:  linear-gradient(180deg, #f1f8f3 0%, #f8faf6 100%);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-pg-bg);
+  color: var(--color-pg-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Gradient utilities */
+.bg-pg-green { background-image: var(--pg-grad-green); }
+.bg-pg-red   { background-image: var(--pg-grad-red); }
+.bg-pg-brand { background-image: var(--pg-grad-brand); }
+.bg-pg-soft  { background-image: var(--pg-grad-soft); }
+.text-pg-gradient {
+  background-image: linear-gradient(90deg, #237a45, #c8202a);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* Shared button styles */
+.pg-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 44px; padding: .65rem 1.4rem; border-radius: 9999px;
+  font-weight: 600; font-size: .9rem; letter-spacing: .02em;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.pg-btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+.pg-btn:active { transform: translateY(0); }
+.pg-btn-red   { background-image: var(--pg-grad-red);   color: #fff; box-shadow: 0 8px 20px -8px rgb(200 32 42 / .55); }
+.pg-btn-green { background-image: var(--pg-grad-green); color: #fff; box-shadow: 0 8px 20px -8px rgb(35 122 69 / .5); }
+.pg-btn-ghost { background: rgb(255 255 255 / .12); color: #fff; border: 1px solid rgb(255 255 255 / .35); backdrop-filter: blur(6px); }
+
+:where(a, button, input):focus-visible {
+  outline: 3px solid rgb(35 122 69 / .45); outline-offset: 2px; border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* HeroUI v3 accent -> PG green (HeroUI reads these CSS variables) */
+:root { --accent: oklch(0.52 0.12 153); --accent-foreground: oklch(0.99 0 0); }
+
+/* Form fields */
+.pg-input {
+  width: 100%; min-height: 46px; padding: .6rem 1rem; border-radius: .9rem;
+  border: 1px solid var(--color-pg-line); background: #fff; color: var(--color-pg-ink); font-size: .95rem;
+  transition: border-color .2s, box-shadow .2s;
+}
+.pg-input:focus { border-color: var(--color-pg-green-600); box-shadow: 0 0 0 4px rgb(35 122 69 / .12); outline: none; }
+.pg-label { display: block; margin-bottom: .35rem; font-size: .8rem; font-weight: 600; color: var(--color-pg-muted); }
+.pg-card { background: var(--color-pg-surface); border: 1px solid var(--color-pg-line); border-radius: 1.25rem; box-shadow: var(--shadow-pg-card); }
