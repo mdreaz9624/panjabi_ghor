@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "isActive": true,
+    "category": "Eid Exclusive",
+    "title": "Premium Panjabi Collection 2024",
+    "subtitle": "Discover the finest fabrics and traditional elegance crafted for your special day.",
+    "buttonText": "SHOP NOW",
+    "href": "/shop/eid-collection",
+    "image": "https://i.ibb.co.com/qLd3HDNV/Kurti-Collection.jpg",
+    "background": "#06101c",
+    "accentColor": "#ffae18",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 2,
+    "isActive": true,
+    "category": "New Arrivals",
+    "title": "Modern Fit Cotton Panjabis",
+    "subtitle": "Breathable, stylish, and perfect for daily wear. Explore our latest drop.",
+    "buttonText": "EXPLORE NOW",
+    "href": "/shop/new-arrivals",
+    "image": "https://i.ibb.co.com/qLd3HDNV/Kurti-Collection.jpg",
+    "background": "#0f5132",
+    "accentColor": "#dc3545",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 3,
+    "isActive": true,
+    "category": "Wedding Special",
+    "title": "Royal Silk & Jamdani",
+    "subtitle": "Make a statement with our exclusive wedding collection. Handcrafted perfection.",
+    "buttonText": "VIEW COLLECTION",
+    "href": "/shop/wedding",
+    "image": "https://i.ibb.co.com/qLd3HDNV/Kurti-Collection.jpg",
+    "background": "#1a1a1a",
+    "accentColor": "#f0ad4e",
+    "textColor": "#f8f9fa"
+  },
+  {
+    "id": 4,
+    "isActive": true,
+    "category": "Limited Offer",
+    "title": "Flat 20% Off on Winter Wear",
+    "subtitle": "Stay warm and stylish. Offer valid until stocks last.",
+    "buttonText": "GRAB THE DEAL",
+    "href": "/shop/winter-sale",
+    "image": "https://i.ibb.co.com/qLd3HDNV/Kurti-Collection.jpg",
+    "background": "#2b1b17",
+    "accentColor": "#e74c3c",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 5,
+    "isActive": true,
+    "category": "Accessories",
+    "title": "Complete Your Look",
+    "subtitle": "Premium Pajamas, Tupis, and Sandals to match your Panjabi.",
+    "buttonText": "SHOP ACCESSORIES",
+    "href": "/shop/accessories",
+    "image": "https://i.ibb.co.com/qLd3HDNV/Kurti-Collection.jpg",
+    "background": "#0b132b",
+    "accentColor": "#3b82f6",
+    "textColor": "#ffffff"
+  }
+]
